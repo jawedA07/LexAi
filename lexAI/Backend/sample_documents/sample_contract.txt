@@ -1,0 +1,97 @@
+PORTFOLIO MANAGEMENT SERVICES AGREEMENT
+
+This Portfolio Management Services Agreement (the "Agreement") is entered into as of
+January 3, 2024 by and between:
+
+Reynolds Capital Management LLC, a Delaware limited liability company ("Client")
+and
+Sterling Bridge Investments, Inc., a Delaware corporation ("Manager")
+
+RECITALS
+
+WHEREAS, Client desires to retain Manager to provide discretionary investment management
+services with respect to the Portfolio (as defined herein); and
+
+WHEREAS, Manager represents that it has the expertise, personnel, and regulatory
+authorizations necessary to provide such services;
+
+NOW, THEREFORE, in consideration of the mutual covenants contained herein, the parties
+agree as follows:
+
+ARTICLE 1 — DEFINITIONS
+
+1.1 "Portfolio" means the investment account holding assets of $12,500,000 established
+at First National Bank, Account No. 887234-001, over which Manager shall have
+discretionary trading authority.
+
+1.2 "Investment Objectives" means capital preservation with moderate growth targeting
+an annual net return of 8-12% as specified in Schedule A.
+
+ARTICLE 2 — APPOINTMENT AND AUTHORITY
+
+2.1 Client hereby appoints Manager as its discretionary investment manager for the Portfolio.
+
+2.2 Manager shall have full discretionary authority to buy, sell, exchange, or otherwise
+deal in securities within the Portfolio subject to the Investment Guidelines in Schedule A.
+
+ARTICLE 3 — TERM
+
+3.1 This Agreement shall commence on January 3, 2024 and continue for a period of
+twenty-four (24) months unless earlier terminated pursuant to Article 9.
+
+ARTICLE 4 — MANAGER REPRESENTATIONS AND WARRANTIES
+
+4.1 Manager represents and warrants that:
+    (a) Manager is registered as an investment adviser under the Investment Advisers Act of 1940;
+    (b) Manager maintains assets under management of no less than Five Hundred Million
+        Dollars ($500,000,000);
+    (c) Manager employs no fewer than fifteen (15) licensed investment professionals;
+    (d) There are no pending regulatory actions or material litigation against Manager.
+
+ARTICLE 5 — FEES
+
+5.1 Client shall pay Manager a management fee of 1.25% per annum of the Portfolio's
+net asset value, calculated quarterly and invoiced within 10 days of each quarter end.
+
+5.2 A performance fee of 15% of net profits above the 8% annual hurdle rate shall be
+payable annually.
+
+ARTICLE 6 — REPORTING
+
+6.1 Manager shall provide Client with quarterly account statements from the custodian.
+
+6.2 Manager shall deliver monthly written performance reports to Client no later than
+the 15th day of the following month.
+
+6.3 Manager shall provide an annual audited report within 90 days of each fiscal year end.
+
+ARTICLE 7 — STANDARD OF CARE
+
+7.1 Manager shall perform its services with the degree of care, skill, prudence, and
+diligence that a prudent professional manager would exercise.
+
+ARTICLE 8 — INDEMNIFICATION
+
+8.1 Manager shall indemnify and hold harmless Client from any losses arising from
+Manager's gross negligence, willful misconduct, or breach of this Agreement.
+
+ARTICLE 9 — TERMINATION
+
+9.1 Either party may terminate this Agreement upon 30 days written notice.
+
+9.2 Upon termination, Manager shall promptly return all Portfolio assets within 5 business days.
+
+ARTICLE 10 — GOVERNING LAW
+
+10.1 This Agreement shall be governed by the laws of the State of New York.
+
+10.2 Any dispute shall be resolved by binding arbitration in New York County.
+
+IN WITNESS WHEREOF, the parties have executed this Agreement as of the date first written above.
+
+REYNOLDS CAPITAL MANAGEMENT LLC          STERLING BRIDGE INVESTMENTS, INC.
+
+By: _________________________           By: _________________________
+Name: Michael Reynolds                  Name: Robert Sterling
+Title: Managing Partner                 Title: Chief Executive Officer
+Date: January 3, 2024                  Date: January 3, 2024

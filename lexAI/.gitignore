@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+backend/venv/
+frontend/node_modules/
+backend/uploads/
+backend/chroma_db/
+*.sqlite3
